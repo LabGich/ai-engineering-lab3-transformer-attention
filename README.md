@@ -24,7 +24,7 @@ transformer-attention/
 ├── examples/
 │   └── attention_demo.py
 │
-└── requirements.txt
+└── pyproject.toml
 ```
 
 ## Understanding the implementation
